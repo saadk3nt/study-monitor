@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# YOLO weights download automatically on first run
+*.pt
